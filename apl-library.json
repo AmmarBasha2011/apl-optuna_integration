@@ -1,20 +1,20 @@
 {
-  "name": "optuna_integration",
-  "package": "optuna-integration",
-  "version": "1.0.0",
-  "title": "مكتبة optuna_integration — مكتبة optuna_integration للغة APL للغة APL",
-  "description": "مكتبة optuna_integration للغة APL. كلمات عربية للغة APL تلف حزمة optuna_integration.",
-  "entry": "optuna_integration_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "optuna-integration"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "optuna_integration"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-optuna_integration"
+ "name": "optuna_integration",
+ "package": "optuna-integration",
+ "version": "1.0.0",
+ "title": "مكتبة optuna_integration للغة APL",
+ "description": "مكتبة optuna_integration للغة APL. كلمات عربية للغة APL تلف حزمة optuna_integration.",
+ "entry": "optuna_integration_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "optuna-integration"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "optuna_integration"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-optuna_integration"
 }
